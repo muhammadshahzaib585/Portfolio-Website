@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Shahzaib — Full-Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Muhammad Shahzaib — a passionate Full-Stack Developer crafting beautiful, high-performance web experiences." />
+  <meta name="keywords" content="full-stack developer, software engineer, web developer, React, Node.js, Python, portfolio" />
+  <meta property="og:title" content="Muhammad Shahzaib — Full-Stack Developer" />
+  <meta property="og:description" content="Crafting beautiful, high-performance web experiences." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ╔══════════════════════════════════════════════════════
+       ║  NAVIGATION
+       ╚══════════════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" id="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Muhammad Shahzaib</span>
+        <span class="logo-bracket">/&gt;</span>
+        <span class="logo-dot"></span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#hero"     class="active" id="nav-home">Home</a></li>
+        <li><a href="#about"               id="nav-about">About</a></li>
+        <li><a href="#skills"              id="nav-skills">Skills</a></li>
+        <li><a href="#services"            id="nav-services">Services</a></li>
+        <li><a href="#portfolio"           id="nav-portfolio">Portfolio</a></li>
+        <li><a href="#resume"              id="nav-resume">Resume</a></li>
+        <li><a href="#contact" class="nav-cta" id="nav-contact">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Mobile navigation">
+    <a href="#hero"      id="mob-home"      onclick="closeMobileNav()">Home</a>
+    <a href="#about"     id="mob-about"     onclick="closeMobileNav()">About</a>
+    <a href="#skills"    id="mob-skills"    onclick="closeMobileNav()">Skills</a>
+    <a href="#services"  id="mob-services"  onclick="closeMobileNav()">Services</a>
+    <a href="#portfolio" id="mob-portfolio" onclick="closeMobileNav()">Portfolio</a>
+    <a href="#resume"    id="mob-resume"    onclick="closeMobileNav()">Resume</a>
+    <a href="#contact"   id="mob-contact"   onclick="closeMobileNav()">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- ╔══════════════════════════════════════════════════════
+         ║  HERO
+         ╚══════════════════════════════════════════════════════ -->
+    <section id="hero" aria-label="Hero introduction">
+      <!-- Animated background layers -->
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <!-- Left: Content -->
+        <div class="hero-content">
+          <div class="hero-badge" id="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M4.22 4.22l2.12 2.12m11.32 11.32 2.12 2.12M1 12h3m16 0h3M4.22 19.78l2.12-2.12m11.32-11.32 2.12-2.12"/>
+            </svg>
+            Available for work &nbsp;·&nbsp; Open to opportunities
+          </div>
+
+          <h1 class="hero-headline" id="hero-headline">
+            Hi, I'm <span class="highlight">Muhammad Shahzaib</span><br />
+            Building Digital<br />Experiences
+          </h1>
+
+          <p class="hero-tagline" id="hero-tagline">
+            <span class="tagline-prefix">// </span>
+            <span id="typed-text"></span>
+            <span class="cursor-blink" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-desc" id="hero-desc">
+            I build things from the ground up — frontend, backend, and everything in between.
+            Currently an intern at Fentix Tech, studying CS at COMSATS, and always exploring
+            new tools to craft polished, real-world products.
+          </p>
+
+          <div class="hero-actions" id="hero-actions">
+            <a href="#contact" class="btn btn-primary" id="btn-hire">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.56-.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+              Hire Me
+            </a>
+            <a href="#portfolio" class="btn btn-outline" id="btn-portfolio">
+              View My Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="hero-stats" id="hero-stats">
+            <div class="hero-stat-item">
+              <div class="hero-stat-number" data-count="1">0+</div>
+              <div class="hero-stat-label">Years Learning</div>
+            </div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-number" data-count="6">0+</div>
+              <div class="hero-stat-label">Projects Done</div>
+            </div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-number" data-count="1" style="font-size: 1.5rem;">Intern</div>
+              <div class="hero-stat-label">Softgrid Solutions</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Photo -->
+        <div class="hero-visual" id="hero-visual">
+          <div class="hero-photo-wrapper">
+            <!-- Animated rings -->
+            <div class="ring ring-1" aria-hidden="true"></div>
+            <div class="ring ring-2" aria-hidden="true"></div>
+            <div class="ring ring-3" aria-hidden="true"></div>
+
+            <!-- Profile photo -->
+            <div class="hero-photo">
+              <img src="profile.png" alt="Muhammad Shahzaib — Full-Stack Developer" id="hero-profile-img" />
+            </div>
+
+            <!-- Floating info badges -->
+            <div class="float-badge badge-top" id="float-badge-1" aria-hidden="true">
+              <span class="badge-icon">⚡</span>
+              <div>
+                <span class="badge-value">Full-Stack</span>
+                <span class="badge-label">MERN / Next.js</span>
+              </div>
+            </div>
+            <div class="float-badge badge-bottom" id="float-badge-2" aria-hidden="true">
+              <span class="badge-icon">🤖</span>
+              <div>
+                <span class="badge-value">Machine Learning</span>
+                <span class="badge-label">Python & Data</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════
+         ║  ABOUT
+         ╚══════════════════════════════════════════════════════ -->
+    <section id="about" aria-label="About me">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">About Me</div>
+          <h2 class="section-title">Full-Stack Developer & <span>Enthusiast Learner</span></h2>
+          <p class="section-subtitle">Crafting thoughtful digital solutions with a blend of technical precision and creative problem solving.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Photo column -->
+          <div class="about-photo-col reveal-left">
+            <div class="about-photo-frame">
+              <div class="about-photo-main">
+                <img src="profile.png" alt="Muhammad Shahzaib — About photo" />
+              </div>
+              <div class="about-photo-deco" aria-hidden="true"></div>
+              <div class="about-exp-badge" id="about-exp-badge" aria-label="1 year of learning">
+                <span class="exp-num">1+</span>
+                <span class="exp-label">Years of<br/>Learning</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Text column -->
+          <div class="about-text-col reveal-right">
+            <div class="section-badge">My Story</div>
+            <h2 class="section-title" style="text-align:left; margin-bottom:20px;">
+              Passionate About<br /><span>Building Things</span>
+            </h2>
+
+            <p class="about-intro">
+              I'm <strong style="color:var(--text-primary)">Muhammad Shahzaib</strong>, a full-stack developer currently working as an intern, with a genuine passion for building things from the ground up — both on the frontend and backend. I love the challenge of turning an idea into a working, polished product, and I'm always exploring new tools and technologies to sharpen my craft.
+            </p>
+
+            <p class="about-intro">
+              As an enthusiast learner, I don't just stick to what I already know — I actively seek out new frameworks, best practices, and real-world problems to solve. Every project is a chance to grow, and I bring that mindset into everything I build.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-highlight" id="highlight-1">
+                <div class="highlight-icon hi-1">💻</div>
+                <div class="highlight-text">
+                  <h4>Full-Stack Mindset</h4>
+                  <p>Comfortable working across the frontend and backend to bring complete solutions to life.</p>
+                </div>
+              </div>
+              <div class="about-highlight" id="highlight-2">
+                <div class="highlight-icon hi-2">📚</div>
+                <div class="highlight-text">
+                  <h4>Always Learning</h4>
+                  <p>Constantly exploring new tools, frameworks, and best practices to stay sharp.</p>
+                </div>
+              </div>
+              <div class="about-highlight" id="highlight-3">
+                <div class="highlight-icon hi-3">🎯</div>
+                <div class="highlight-text">
+                  <h4>Detail Driven</h4>
+                  <p>I care about clean code, responsive design, and getting the small things right.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-stats" id="about-stats">
+              <div class="stat-card">
+                <span class="stat-card-number counter" data-target="1">0</span>
+                <span class="stat-card-label">Years Exp.</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card-number counter" data-target="6">0</span>
+                <span class="stat-card-label">Projects</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card-number counter" data-target="20">0</span>
+                <span class="stat-card-label">Tech Tools</span>
+              </div>
+            </div>
+
+            <div style="margin-top: 32px;">
+              <a href="Muhammad_Shahzaib_Resume.html" class="btn btn-primary" id="btn-download-cv" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+                Download CV (PDF)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════
+         ║  SKILLS
+         ╚══════════════════════════════════════════════════════ -->
+    <section id="skills" aria-label="Skills and technologies">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">My Expertise</div>
+          <h2 class="section-title">Skills & <span>Technologies</span></h2>
+          <p class="section-subtitle">A curated toolkit built through years of hands-on project experience and continuous learning.</p>
+        </div>
+
+        <div class="skills-layout">
+          <!-- Skill Bars -->
+          <div class="reveal-left">
+            <h3 class="skills-col-title"><span></span> Core Proficiencies</h3>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name"><span class="skill-emoji">🌐</span> HTML5 & Semantics</span>
+                <span class="skill-pct">98%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="98"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name"><span class="skill-emoji">🎨</span> CSS3 & Animations</span>
+                <span class="skill-pct">95%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name"><span class="skill-emoji">⚡</span> JavaScript (ES2024)</span>
+                <span class="skill-pct">92%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name"><span class="skill-emoji">⚛️</span> React & Next.js</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name"><span class="skill-emoji">🖌️</span> UI/UX Design (Figma)</span>
+                <span class="skill-pct">82%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name"><span class="skill-emoji">🗄️</span> Node.js & APIs</span>
+                <span class="skill-pct">76%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="76"></div></div>
+            </div>
+          </div>
+
+          <!-- Tech Icon Grid -->
+          <div class="reveal-right">
+            <h3 class="skills-col-title"><span></span> Tools & Stack</h3>
+
+            <div class="tech-icons-grid">
+              <div class="tech-icon-card" id="tech-html">
+                <span class="t-icon">🌐</span>
+                <span class="t-name">HTML5</span>
+              </div>
+              <div class="tech-icon-card" id="tech-css">
+                <span class="t-icon">🎨</span>
+                <span class="t-name">CSS3</span>
+              </div>
+              <div class="tech-icon-card" id="tech-js">
+                <span class="t-icon">⚡</span>
+                <span class="t-name">JS</span>
+              </div>
+              <div class="tech-icon-card" id="tech-react">
+                <span class="t-icon">⚛️</span>
+                <span class="t-name">React</span>
+              </div>
+              <div class="tech-icon-card" id="tech-next">
+                <span class="t-icon">▲</span>
+                <span class="t-name">Next.js</span>
+              </div>
+              <div class="tech-icon-card" id="tech-ts">
+                <span class="t-icon">📘</span>
+                <span class="t-name">TypeScript</span>
+              </div>
+              <div class="tech-icon-card" id="tech-figma">
+                <span class="t-icon">🖌️</span>
+                <span class="t-name">Figma</span>
+              </div>
+              <div class="tech-icon-card" id="tech-node">
+                <span class="t-icon">🟩</span>
+                <span class="t-name">Node.js</span>
+              </div>
+              <div class="tech-icon-card" id="tech-git">
+                <span class="t-icon">🔀</span>
+                <span class="t-name">Git</span>
+              </div>
+              <div class="tech-icon-card" id="tech-tailwind">
+                <span class="t-icon">💨</span>
+                <span class="t-name">Tailwind</span>
+              </div>
+              <div class="tech-icon-card" id="tech-mongo">
+                <span class="t-icon">🍃</span>
+                <span class="t-name">MongoDB</span>
+              </div>
+              <div class="tech-icon-card" id="tech-gsap">
+                <span class="t-icon">✨</span>
+                <span class="t-name">GSAP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════
+         ║  SERVICES
+         ╚══════════════════════════════════════════════════════ -->
+    <section id="services" aria-label="Services offered">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">What I Offer</div>
+          <h2 class="section-title">Services That <span>Drive Results</span></h2>
+          <p class="section-subtitle">From pixel-perfect UIs to full-stack solutions — I bring your vision to life with technical excellence.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card reveal" id="service-webdesign">
+            <div class="service-icon-wrap si-1">🎨</div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-desc">
+              Thoughtful, research-backed design that balances aesthetics with usability. I create wireframes,
+              prototypes, and production-ready design systems in Figma — ensuring every pixel has a purpose and
+              every interaction feels intuitive.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Figma</span>
+              <span class="service-tag">Prototyping</span>
+              <span class="service-tag">Design System</span>
+              <span class="service-tag">User Research</span>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card reveal" id="service-frontend">
+            <div class="service-icon-wrap si-2">⚡</div>
+            <h3 class="service-title">Frontend Development</h3>
+            <p class="service-desc">
+              High-performance web apps built with React, Next.js, and modern JavaScript. I write clean,
+              maintainable code with a strong focus on Core Web Vitals, accessibility (WCAG 2.1), and
+              cross-browser compatibility.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">React</span>
+              <span class="service-tag">Next.js</span>
+              <span class="service-tag">TypeScript</span>
+              <span class="service-tag">Performance</span>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card reveal" id="service-responsive">
+            <div class="service-icon-wrap si-3">📱</div>
+            <h3 class="service-title">Responsive Web Design</h3>
+            <p class="service-desc">
+              Mobile-first layouts that look stunning on every screen size — from small phones to ultra-wide
+              monitors. I leverage CSS Grid, Flexbox, and fluid typography to ensure a flawless experience
+              on all devices.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Mobile-First</span>
+              <span class="service-tag">CSS Grid</span>
+              <span class="service-tag">Flexbox</span>
+              <span class="service-tag">Adaptive UI</span>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card reveal" id="service-animation">
+            <div class="service-icon-wrap si-4">✨</div>
+            <h3 class="service-title">Web Animation & Interaction</h3>
+            <p class="service-desc">
+              Bringing interfaces to life with purposeful micro-animations, smooth transitions, and engaging
+              scroll effects using GSAP, Framer Motion, and CSS animations — without sacrificing performance
+              or accessibility.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">GSAP</span>
+              <span class="service-tag">Framer Motion</span>
+              <span class="service-tag">CSS Animations</span>
+              <span class="service-tag">Scroll FX</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Banner -->
+        <div class="services-cta reveal" id="services-cta">
+          <h3>Ready to build something <span style="background:var(--gradient-hero);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">remarkable?</span></h3>
+          <p>Let's collaborate and turn your ideas into a powerful, user-loved product.</p>
+          <a href="#contact" class="btn btn-primary" id="cta-contact-btn">
+            Start a Conversation
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════
+         ║  PORTFOLIO
+         ╚══════════════════════════════════════════════════════ -->
+    <section id="portfolio" aria-label="Featured projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">My Work</div>
+          <h2 class="section-title">Featured <span>Projects</span></h2>
+          <p class="section-subtitle">A selection of my recent work. Real-world solutions combining design, performance, and modern technologies.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          <div class="portfolio-card reveal-left">
+            <div class="portfolio-img">
+              <div class="img-placeholder" style="background: linear-gradient(135deg, #1e293b, #0f172a);">
+                <span>Universal CRM</span>
+              </div>
+              <div class="portfolio-overlay">
+                <a href="https://github.com/muhammadshahzaib585/universal-crm-dashboard" class="portfolio-link" target="_blank" aria-label="View Code"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">Universal CRM Dashboard</h3>
+              <p class="portfolio-desc">A responsive, professional CRM dashboard UI built with React & Tailwind CSS featuring auth pages and live-style stats.</p>
+              <div class="portfolio-tags">
+                <span class="p-tag">React</span>
+                <span class="p-tag">Tailwind CSS</span>
+                <span class="p-tag">TypeScript</span>
+              </div>
+              <div class="portfolio-actions" style="margin-top: 16px; display: flex; gap: 12px; font-size: 14px;">
+                <a href="https://github.com/muhammadshahzaib585/universal-crm-dashboard" target="_blank" style="color: var(--text-secondary); text-decoration: none;">View on GitHub &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="portfolio-card reveal-right">
+            <div class="portfolio-img">
+               <div class="img-placeholder" style="background: linear-gradient(135deg, #2d1b4e, #170d2b);">
+                <span>Ember & Oak</span>
+              </div>
+              <div class="portfolio-overlay">
+                <a href="https://github.com/muhammadshahzaib585/Restaurant-website" class="portfolio-link" target="_blank" aria-label="View Code"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">Restaurant Website</h3>
+              <p class="portfolio-desc">Ember & Oak is a premium, fully responsive restaurant website built with React 19, Vite, and React Router v7.</p>
+              <div class="portfolio-tags">
+                <span class="p-tag">React 19</span>
+                <span class="p-tag">Vite</span>
+                <span class="p-tag">JavaScript</span>
+              </div>
+              <div class="portfolio-actions" style="margin-top: 16px; display: flex; gap: 12px; font-size: 14px;">
+                <a href="https://github.com/muhammadshahzaib585/Restaurant-website" target="_blank" style="color: var(--text-secondary); text-decoration: none;">View on GitHub &rarr;</a>
+              </div>
+            </div>
+          </div>
+          
+           <!-- Project 3 -->
+          <div class="portfolio-card reveal-left">
+            <div class="portfolio-img">
+               <div class="img-placeholder" style="background: linear-gradient(135deg, #0d3b36, #051c19);">
+                <span>Freelance Market</span>
+              </div>
+              <div class="portfolio-overlay">
+                <a href="https://github.com/muhammadshahzaib585/Freelance-Marketplace-Website" class="portfolio-link" target="_blank" aria-label="View Code"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">Freelance Marketplace</h3>
+              <p class="portfolio-desc">A responsive freelance marketplace platform connecting clients with independent professionals. Built with HTML, CSS, and JS.</p>
+              <div class="portfolio-tags">
+                <span class="p-tag">HTML</span>
+                <span class="p-tag">CSS</span>
+                <span class="p-tag">JavaScript</span>
+              </div>
+              <div class="portfolio-actions" style="margin-top: 16px; display: flex; gap: 12px; font-size: 14px;">
+                <a href="https://github.com/muhammadshahzaib585/Freelance-Marketplace-Website" target="_blank" style="color: var(--text-secondary); text-decoration: none;">View on GitHub &rarr;</a>
+              </div>
+            </div>
+          </div>
+          
+           <!-- Project 4 -->
+          <div class="portfolio-card reveal-right">
+            <div class="portfolio-img">
+               <div class="img-placeholder" style="background: linear-gradient(135deg, #4a1528, #240a13);">
+                <span>Student Registration</span>
+              </div>
+              <div class="portfolio-overlay">
+                <a href="https://github.com/muhammadshahzaib585/student-registration-system" class="portfolio-link" target="_blank" aria-label="View Code"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">Registration System</h3>
+              <p class="portfolio-desc">A responsive Student Registration System featuring form validation, dynamic table rendering, and full CRUD functionality.</p>
+              <div class="portfolio-tags">
+                <span class="p-tag">Bootstrap</span>
+                <span class="p-tag">JavaScript</span>
+                <span class="p-tag">HTML & CSS</span>
+              </div>
+              <div class="portfolio-actions" style="margin-top: 16px; display: flex; gap: 12px; font-size: 14px;">
+                <a href="https://github.com/muhammadshahzaib585/student-registration-system" target="_blank" style="color: var(--text-secondary); text-decoration: none;">View on GitHub &rarr;</a>
+              </div>
+            </div>
+          </div>
+          
+           <!-- Project 5 -->
+          <div class="portfolio-card reveal-left">
+            <div class="portfolio-img">
+               <div class="img-placeholder" style="background: linear-gradient(135deg, #1c3d5a, #0b1a29);">
+                <span>Instagram Clone</span>
+              </div>
+              <div class="portfolio-overlay">
+                <a href="https://github.com/muhammadshahzaib585/FentixTech-Instagram-UI-Clone" class="portfolio-link" target="_blank" aria-label="View Code"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">Instagram UI Clone</h3>
+              <p class="portfolio-desc">A fully responsive, interactive Instagram UI clone built with vanilla HTML, CSS, and JS. Features dark mode and dynamic liking.</p>
+              <div class="portfolio-tags">
+                <span class="p-tag">Vanilla JS</span>
+                <span class="p-tag">HTML5</span>
+                <span class="p-tag">CSS3</span>
+              </div>
+              <div class="portfolio-actions" style="margin-top: 16px; display: flex; gap: 12px; font-size: 14px;">
+                <a href="https://github.com/muhammadshahzaib585/FentixTech-Instagram-UI-Clone" target="_blank" style="color: var(--text-secondary); text-decoration: none;">View on GitHub &rarr;</a>
+              </div>
+            </div>
+          </div>
+          
+           <!-- Project 6 -->
+          <div class="portfolio-card reveal-right">
+            <div class="portfolio-img">
+               <div class="img-placeholder" style="background: linear-gradient(135deg, #3f2a1c, #1f1208);">
+                <span>Winter Gallery</span>
+              </div>
+              <div class="portfolio-overlay">
+                <a href="https://github.com/muhammadshahzaib585/FentixTech-Winter-Gallery-UI-Clone" class="portfolio-link" target="_blank" aria-label="View Code"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">Winter Gallery UI</h3>
+              <p class="portfolio-desc">Responsive Winter Gallery website clone with CSS-only hamburger menu, gallery hover overlays, and localStorage session booking.</p>
+              <div class="portfolio-tags">
+                <span class="p-tag">Vanilla JS</span>
+                <span class="p-tag">CSS3</span>
+                <span class="p-tag">HTML5</span>
+              </div>
+              <div class="portfolio-actions" style="margin-top: 16px; display: flex; gap: 12px; font-size: 14px;">
+                <a href="https://github.com/muhammadshahzaib585/FentixTech-Winter-Gallery-UI-Clone" target="_blank" style="color: var(--text-secondary); text-decoration: none;">View on GitHub &rarr;</a>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════
+         ║  RESUME / EDUCATION & EXPERIENCE
+         ╚══════════════════════════════════════════════════════ -->
+    <section id="resume" aria-label="Resume and Experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">My Journey</div>
+          <h2 class="section-title">Education & <span>Experience</span></h2>
+          <p class="section-subtitle">A timeline of my professional career and academic achievements.</p>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Experience Column -->
+          <div class="resume-col reveal-left">
+            <h3 class="resume-col-title">
+              <span class="resume-icon">💼</span> Professional Experience
+            </h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">May 2024 — Present</div>
+                <h4 class="timeline-title">Full Stack Developer (Internship)</h4>
+                <div class="timeline-company">Fentix Tech — Remote</div>
+                <p class="timeline-text">Working as a Full Stack Development intern, building and contributing to full-stack web applications remotely.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="resume-col reveal-right">
+            <h3 class="resume-col-title">
+              <span class="resume-icon">🎓</span> Education & Certifications
+            </h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">July 2023 — 2027</div>
+                <h4 class="timeline-title">BS in Computer Science</h4>
+                <div class="timeline-company">COMSATS University Islamabad</div>
+                <p class="timeline-text">6th Semester. Coursework: Data Structures, Database Systems, Object-Oriented Programming, Software Engineering, AI.</p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Pre-University</div>
+                <h4 class="timeline-title">Pre-Medical to Pre-Engineering</h4>
+                <div class="timeline-company">Army Public School (APSACS)</div>
+                <p class="timeline-text">Completed high school education with a focus on core sciences and mathematics.</p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">April 2024</div>
+                <h4 class="timeline-title">HTML & JavaScript Foundations</h4>
+                <div class="timeline-company">Cisco Networking Academy</div>
+                <p class="timeline-text">Completed fundamental certifications in Web Development, HTML5, CSS3, and JavaScript.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════
+         ║  TESTIMONIALS
+         ╚══════════════════════════════════════════════════════ -->
+    <section id="testimonials" aria-label="Client Testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">Testimonials</div>
+          <h2 class="section-title">What <span>Clients Say</span></h2>
+          <p class="section-subtitle">Feedback from people I've had the pleasure of working with.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card reveal">
+            <div class="t-quote-icon">"</div>
+            <p class="t-text">Alex is an exceptional developer who truly understands both design and code. The project was delivered ahead of schedule and the attention to detail was incredible. Highly recommended!</p>
+            <div class="t-author">
+              <div class="t-avatar" style="background: #7c3aed;">S</div>
+              <div class="t-info">
+                <h4>Sarah Jenkins</h4>
+                <span>CEO, Startup Hub</span>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card reveal">
+            <div class="t-quote-icon">"</div>
+            <p class="t-text">Working with Alex was a breeze. They took our messy concept and turned it into a sleek, performant application. The UI animations they added took our brand to the next level.</p>
+            <div class="t-author">
+              <div class="t-avatar" style="background: #06d6c7; color: #080b14;">M</div>
+              <div class="t-info">
+                <h4>Michael Chen</h4>
+                <span>Product Manager, TechNova</span>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card reveal">
+            <div class="t-quote-icon">"</div>
+            <p class="t-text">A rare combination of technical brilliance and design intuition. Alex doesn't just build what you ask for, they actively improve the product with smart UX suggestions.</p>
+            <div class="t-author">
+              <div class="t-avatar" style="background: #f72585;">E</div>
+              <div class="t-info">
+                <h4>Elena Rodriguez</h4>
+                <span>Founder, Creative Web</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ╔══════════════════════════════════════════════════════
+         ║  CONTACT
+         ╚══════════════════════════════════════════════════════ -->
+    <section id="contact" aria-label="Contact me">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">Get In Touch</div>
+          <h2 class="section-title">Let's Work <span>Together</span></h2>
+          <p class="section-subtitle">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info reveal-left">
+            <h3 class="contact-title">Contact Information</h3>
+            <p class="contact-desc">Fill out the form and I will get back to you within 24 hours.</p>
+            
+            <div class="c-info-item">
+              <div class="c-info-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.56-.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+              <div class="c-info-text">
+                <span>Phone / WhatsApp</span>
+                <p>0324-6650768</p>
+              </div>
+            </div>
+            
+            <div class="c-info-item">
+              <div class="c-info-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+              <div class="c-info-text">
+                <span>Email</span>
+                <p>muhammadshahzaib.cui@gmail.com</p>
+              </div>
+            </div>
+            
+            <div class="c-info-item">
+              <div class="c-info-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div class="c-info-text">
+                <span>Location</span>
+                <p>Lahore, Pakistan</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap reveal-right">
+            <form id="contact-form" class="contact-form" action="#" method="POST">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+              
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                Send Message
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer id="footer">
+    <div class="footer-inner container">
+      <div class="footer-top">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-name">Muhammad Shahzaib</span>
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer-socials">
+          <a href="https://github.com/muhammadshahzaib585" aria-label="GitHub" class="social-link" target="_blank"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+          <a href="https://www.linkedin.com/in/muhammad-shahzaib-791848396" aria-label="LinkedIn" class="social-link" target="_blank"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="https://wa.me/923246650768" aria-label="WhatsApp" class="social-link" target="_blank"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 <span>Muhammad Shahzaib</span>. Crafted with ❤️ and lots of ☕ · All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

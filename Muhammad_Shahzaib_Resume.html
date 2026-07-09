@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Shahzaib — Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f4f6f9;
+      color: #1a1a2e;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* ── Print button (hidden when printing) ── */
+    .print-bar {
+      background: #7c3aed;
+      color: #fff;
+      text-align: center;
+      padding: 12px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .print-bar button {
+      margin-left: 16px;
+      background: #fff;
+      color: #7c3aed;
+      border: none;
+      padding: 6px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    @media print { .print-bar { display: none; } }
+
+    /* ── Page ── */
+    .page {
+      max-width: 860px;
+      margin: 24px auto;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 40px rgba(0,0,0,0.12);
+    }
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; border-radius: 0; box-shadow: none; }
+    }
+
+    /* ── Header ── */
+    .resume-header {
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      padding: 40px 44px 36px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+    .header-name {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 4px;
+    }
+    .header-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: #a78bfa;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .header-contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+    }
+    .header-contacts a, .header-contacts span {
+      color: #e2e8f0;
+      font-size: 12.5px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .header-contacts a:hover { color: #a78bfa; }
+    .header-photo {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #a78bfa;
+    }
+
+    /* ── Body ── */
+    .resume-body {
+      display: grid;
+      grid-template-columns: 1fr 260px;
+    }
+    .main-col { padding: 36px 40px; }
+    .side-col {
+      background: #f8f7ff;
+      border-left: 1px solid #e5e7eb;
+      padding: 36px 28px;
+    }
+
+    /* ── Section ── */
+    .section { margin-bottom: 32px; }
+    .section-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #7c3aed;
+      border-bottom: 2px solid #7c3aed;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+    }
+
+    /* ── Summary ── */
+    .summary-text {
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: #374151;
+    }
+
+    /* ── Timeline ── */
+    .timeline-item { margin-bottom: 20px; position: relative; padding-left: 16px; }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #7c3aed;
+    }
+    .tl-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .tl-title { font-size: 14px; font-weight: 600; color: #111827; }
+    .tl-date {
+      font-size: 11px;
+      font-weight: 500;
+      color: #6b7280;
+      white-space: nowrap;
+      background: #f3f4f6;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .tl-company { font-size: 12.5px; font-weight: 500; color: #7c3aed; margin: 2px 0 6px; }
+    .tl-desc { font-size: 12.5px; line-height: 1.6; color: #4b5563; }
+
+    /* ── Skills sidebar ── */
+    .skill-group { margin-bottom: 20px; }
+    .skill-group-title { font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 8px; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .skill-tag {
+      background: #ede9fe;
+      color: #5b21b6;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+
+    /* ── Bar skills ── */
+    .bar-skill { margin-bottom: 12px; }
+    .bar-label { display: flex; justify-content: space-between; font-size: 12px; color: #374151; margin-bottom: 4px; }
+    .bar-track { background: #e5e7eb; border-radius: 4px; height: 6px; }
+    .bar-fill { height: 6px; border-radius: 4px; background: linear-gradient(90deg, #7c3aed, #06d6a0); }
+
+    /* ── Certifications ── */
+    .cert-item { margin-bottom: 12px; }
+    .cert-name { font-size: 12.5px; font-weight: 600; color: #111827; }
+    .cert-by { font-size: 11.5px; color: #6b7280; }
+
+    /* ── Links ── */
+    .link-item { display: flex; align-items: center; gap: 7px; margin-bottom: 10px; font-size: 12.5px; }
+    .link-item a { color: #5b21b6; text-decoration: none; word-break: break-all; }
+    .link-icon { font-size: 14px; }
+  </style>
+</head>
+<body>
+
+<div class="print-bar">
+  📄 Muhammad Shahzaib — Resume
+  <button onclick="window.print()">⬇ Download / Print PDF</button>
+</div>
+
+<div class="page">
+
+  <!-- ── Header ── -->
+  <div class="resume-header">
+    <div>
+      <div class="header-name">Muhammad Shahzaib</div>
+      <div class="header-title">Full-Stack Developer &amp; Enthusiast Learner</div>
+      <div class="header-contacts">
+        <span>📍 Lahore, Pakistan</span>
+        <a href="tel:+923246650768">📞 0324-6650768</a>
+        <a href="mailto:muhammadshahzaib.cui@gmail.com">✉ muhammadshahzaib.cui@gmail.com</a>
+        <a href="https://github.com/muhammadshahzaib585" target="_blank">⌂ github.com/muhammadshahzaib585</a>
+        <a href="https://www.linkedin.com/in/muhammad-shahzaib-791848396" target="_blank">in linkedin.com/in/muhammad-shahzaib</a>
+      </div>
+    </div>
+    <img class="header-photo" src="profile.png" alt="Muhammad Shahzaib" />
+  </div>
+
+  <!-- ── Body ── -->
+  <div class="resume-body">
+
+    <!-- ── Main Column ── -->
+    <div class="main-col">
+
+      <!-- Summary -->
+      <div class="section">
+        <div class="section-title">Professional Summary</div>
+        <p class="summary-text">
+          I'm a passionate Full-Stack Developer currently interning at Fentix Tech and studying Computer Science
+          at COMSATS University Islamabad (6th Semester). I love building complete, polished web applications
+          — from the frontend UI down to the backend API. As an enthusiast learner I actively explore new
+          frameworks, best practices, and real-world problems to sharpen my craft every day.
+        </p>
+      </div>
+
+      <!-- Experience -->
+      <div class="section">
+        <div class="section-title">Professional Experience</div>
+        <div class="timeline-item">
+          <div class="tl-header">
+            <div class="tl-title">Full Stack Developer — Internship</div>
+            <div class="tl-date">May 2024 – Present</div>
+          </div>
+          <div class="tl-company">Fentix Tech · Remote</div>
+          <div class="tl-desc">
+            Working as a Full Stack Development intern, building and contributing to production-level web applications.
+            Collaborated on feature development, UI implementation, and API integration across multiple projects.
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="section">
+        <div class="section-title">Education</div>
+        <div class="timeline-item">
+          <div class="tl-header">
+            <div class="tl-title">BS Computer Science</div>
+            <div class="tl-date">July 2023 – 2027</div>
+          </div>
+          <div class="tl-company">COMSATS University Islamabad · 6th Semester</div>
+          <div class="tl-desc">
+            Coursework: Data Structures &amp; Algorithms, Database Systems, OOP, Software Engineering,
+            Artificial Intelligence, Web Technologies.
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-header">
+            <div class="tl-title">Pre-Engineering (F.Sc)</div>
+            <div class="tl-date">Pre-University</div>
+          </div>
+          <div class="tl-company">Army Public School &amp; College (APSACS)</div>
+          <div class="tl-desc">Completed Intermediate with Physics, Chemistry, and Mathematics.</div>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div class="section">
+        <div class="section-title">Featured Projects</div>
+        <div class="timeline-item">
+          <div class="tl-header">
+            <div class="tl-title">Universal CRM Dashboard</div>
+            <div class="tl-date">React · Tailwind · TypeScript</div>
+          </div>
+          <div class="tl-desc">Professional CRM dashboard UI with auth pages, sidebar navigation, stat cards, and revenue chart.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-header">
+            <div class="tl-title">Restaurant Website (Ember &amp; Oak)</div>
+            <div class="tl-date">React 19 · Vite · React Router</div>
+          </div>
+          <div class="tl-desc">Premium, fully responsive restaurant website with custom theming system and zero-CDN hand-written CSS.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-header">
+            <div class="tl-title">Freelance Marketplace Platform</div>
+            <div class="tl-date">HTML · CSS · JavaScript</div>
+          </div>
+          <div class="tl-desc">Responsive freelance marketplace connecting clients with professionals — homepage, talent browsing, and hiring features.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-header">
+            <div class="tl-title">Student Registration System</div>
+            <div class="tl-date">Bootstrap · JavaScript</div>
+          </div>
+          <div class="tl-desc">Full CRUD student registration system with form validation, dynamic table rendering, and localStorage persistence.</div>
+        </div>
+      </div>
+
+    </div><!-- /main-col -->
+
+    <!-- ── Side Column ── -->
+    <div class="side-col">
+
+      <!-- Skills -->
+      <div class="section">
+        <div class="section-title">Technical Skills</div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Frontend</div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Backend &amp; Database</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Languages</div>
+          <div class="skill-tags">
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Tools &amp; Platforms</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git &amp; GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Vite</span>
+            <span class="skill-tag">Vercel</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proficiency -->
+      <div class="section">
+        <div class="section-title">Proficiency</div>
+        <div class="bar-skill">
+          <div class="bar-label"><span>HTML / CSS</span><span>90%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
+        </div>
+        <div class="bar-skill">
+          <div class="bar-label"><span>JavaScript</span><span>80%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:80%"></div></div>
+        </div>
+        <div class="bar-skill">
+          <div class="bar-label"><span>React / Next.js</span><span>75%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:75%"></div></div>
+        </div>
+        <div class="bar-skill">
+          <div class="bar-label"><span>Node / Express</span><span>65%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:65%"></div></div>
+        </div>
+        <div class="bar-skill">
+          <div class="bar-label"><span>Python</span><span>60%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:60%"></div></div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="section">
+        <div class="section-title">Certifications</div>
+        <div class="cert-item">
+          <div class="cert-name">HTML Foundations</div>
+          <div class="cert-by">Cisco Networking Academy · Apr 2024</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">JavaScript Foundations</div>
+          <div class="cert-by">Cisco Networking Academy · Apr 2024</div>
+        </div>
+      </div>
+
+      <!-- Links -->
+      <div class="section">
+        <div class="section-title">Links</div>
+        <div class="link-item"><span class="link-icon">⌂</span><a href="https://github.com/muhammadshahzaib585" target="_blank">github.com/muhammadshahzaib585</a></div>
+        <div class="link-item"><span class="link-icon">in</span><a href="https://www.linkedin.com/in/muhammad-shahzaib-791848396" target="_blank">linkedin.com/in/muhammad-shahzaib</a></div>
+        <div class="link-item"><span class="link-icon">✉</span><a href="mailto:muhammadshahzaib.cui@gmail.com">muhammadshahzaib.cui@gmail.com</a></div>
+      </div>
+
+    </div><!-- /side-col -->
+  </div><!-- /resume-body -->
+
+</div><!-- /page -->
+
+</body>
+</html>
